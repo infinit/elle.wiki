@@ -27,7 +27,7 @@ _N.B.: Examples are located at `/home/root/examples`. You can overwrite that fol
 
 Run `bash` in the container.
 ```
-$> docker run --rm -i -v /tmp/out:/home/root/build -t dimrok/elle:0.2.0-1898-gf078e37 /bin/bash
+$> docker run --rm -i -v /tmp/out:/home/root/build -t mefyl/elle /bin/bash
 ```
 _N.B.: `-v /tmp/out:/home/root/build` serves as build folder, otherwise, you'll have to rebuild from scratch after killing the container._
 
@@ -36,7 +36,7 @@ You can edit examples in-place, by installing and running a text editor directly
 Considering you've extracted the examples to `/tmp/examples`, on your *host*.
 
 ```
-$> docker run --rm -i -v /tmp/examples:/home/root/examples:ro -v /tmp/out:/home/root/build -t elle:0.2.0-1913-g898db85 bin/bash
+$> docker run --rm -i -v /tmp/examples:/home/root/examples:ro -v /tmp/out:/home/root/build -t mefyl/elle bin/bash
 <docker>::/home/root/build# drake ../examples -j 3
 ```
 
@@ -44,8 +44,8 @@ or, in a non-interactive manner.
 
 ```
 # Invoke Drake (without using a intermediate shell).
-$> docker run --rm -i -v /tmp/examples:/home/root/examples:ro -v /tmp/out:/home/root/build -t elle:0.2.0-1913-g898db85 drake ../examples -j 3
-$> docker run --rm -i -v /tmp/out:/home/root/build -t elle:0.2.0-1913-g898db85 ./bin/samples/get_wikipedia
+$> docker run --rm -i -v /tmp/examples:/home/root/examples:ro -v /tmp/out:/home/root/build -t mefyl/elle drake ../examples -j 3
+$> docker run --rm -i -v /tmp/out:/home/root/build -t mefyl/elle ./bin/samples/get_wikipedia
 ```
 _N.B.: In this case, because the examples are stored on the host, you can use your favorite editor to edit them._
 
