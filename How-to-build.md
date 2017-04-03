@@ -1,0 +1,49 @@
+# Clone
+
+Elle is accessible on GitHub at [https://github.com/infinit/elle](https://github.com/infinit/elle).
+
+If your Git version is 1.6.5 or later.
+
+```
+$ git clone https://github.com/infinit/elle --recursive
+```
+
+else
+
+```
+$ git clone https://github.com/infinit/elle
+$ cd elle
+$ git submodule update --init --recursive
+```
+
+_N.B.: Elle comes with many submodules. Do not forget to update submodules when you update Elle._
+
+Elle uses Infinit's buildsystem, which is, for the sake of simplicity, a submodule of Elle.
+
+# Build
+
+As mentioned earlier, Elle uses Drake. You can take a look at the `drakefile`, located at the root of the git repository.
+
+## Buildscript
+
+Elle comes with buildscripts for GNULinux 64-bit, GNULinux 32-bit, macOS and Windows 64-bit (cross-compilation from GNULinux), which define a few elements like the compiler to use, paths to certain resources, environment variables, etc.  Those scripts aren't mandatory but can greatly simplify Drake's invocation.
+
+Depending on your platform, it should be as simple as:
+
+```
+cd _build/<plateform>
+./drake //build -j 4
+```
+
+## Rules
+
+The `drakefile` defines rules, that represents list of targets to build.
+
+- **//build**: Build Elle, creating libraries (static or shared, depending on your platform)
+- **//install**: Build Elle and install it a the given prefix (specified by `--prefix <prefix>`)
+- **//tests**: Build Elle's test suite
+- **//check**: Build and run Elle's test suite
+- **//examples**: Build examples and run non interactive Elle's examples
+- **//docker**: Build a Docker image with Elle installed
+
+##
