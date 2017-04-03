@@ -125,7 +125,7 @@ $ make -j 4
 Edit the Makefile and change SOURCE_DIR and ELLE constants.
 
 ```
-<docker>:/home/root/build# make -f <path_to_examples>/Makefile -j 4
+$ make -f <path_to_examples>/Makefile -j 4
 ```
 
 # What's next?
