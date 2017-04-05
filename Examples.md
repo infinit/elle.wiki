@@ -19,7 +19,9 @@ You use use our [Docker image](#embrace-the-laziness-use-docker), [download our 
 
 Examples comes with build scripts for [Drake](https://github.com/infinit/drake), [CMake](https://cmake.org) and [make](https://www.gnu.org/software/make).
 
-# Embrace the laziness: use Docker
+## Getting Elle
+
+### Embrace the laziness: use Docker
 
 If you want to give Elle a try and play with our examples, you can use our Docker image that contains Elle, built and installed, [gcc](https://gcc.gnu.org), [python3](https://www.python.org) and [Drake](https://github.com/infinit/drake) so you don't have to worry about anything.
 
@@ -49,7 +51,7 @@ $> docker run --rm -i -v /tmp/out:/home/root/build -t mefyl/elle ./bin/samples/g
 ```
 _N.B.: In this case, because the examples are stored on the host, you can use your favorite editor to edit them._
 
-## Use the tarball
+### Use the tarball
 
 We provide a tarball of Elle, built for Ubuntu LTS and later. Extract Elle anywhere you like.
 
@@ -57,19 +59,19 @@ We provide a tarball of Elle, built for Ubuntu LTS and later. Extract Elle anywh
 $> tar xvf elle.tar.gz -C <path>
 ```
 
-## Use git
+### Use git
 
 For the section, consult [the build section]() of this wiki. In this case, you can use or the examples located on the git repository, or the tarball containing examples.
 
-# Build, run, tweak and re-run
+## Build, run, tweak and re-run
 
 Once you have Elle installed, you can build and run our examples. Depending on how you retrieved Elle, the procedure may vary.
 
-## If you used Docker
+### If you used Docker
 
 From the container, you can directly run Drake, CMake or make.
 
-### Drake
+#### Drake
 
 ```
 <docker>:/home/root/build# drake ../examples -j 4
@@ -78,14 +80,14 @@ From the container, you can directly run Drake, CMake or make.
 /opt/drake/src/bin/drake: Leaving directory `/home/root/build'
 ```
 
-### CMake
+#### CMake
 
 ```
 <docker>:/home/root/build# cmake ../examples
 <docker>:/home/root/build# make -j 4
 ```
 
-### Make
+#### Make
 
 ```
 <docker>:/home/root/build# make -f ../examples/Makefile -j 4
@@ -93,25 +95,25 @@ From the container, you can directly run Drake, CMake or make.
 
 Built examples will be located in `/home/root/build/bin`.
 
-## If you installed Elle (or built it).
+### If you installed Elle (or built it).
 
 If you chose not to use the Docker image, you will probably need to set a few paths for Elle's examples to build.
 
-### Drake
+#### Drake
 
-#### From the Git repository:
+##### From the Git repository:
 
 ```
 $ drake //examples -j 4
 ```
 
-#### Using the examples tarball
+##### Using the examples tarball
 
 ```
 $ drake <path_to_examples> -j 4 --elle <path_to_elle>
 ```
 
-### CMake
+#### CMake
 
 Edit the CMakelists.txt and change both include_directories and link_directories. Default is `/usr/elle`.
 
@@ -120,7 +122,7 @@ $ cmake <path_to_examples>
 $ make -j 4
 ```
 
-### Make
+#### Make
 
 Edit the Makefile and change SOURCE_DIR and ELLE constants.
 
@@ -128,7 +130,7 @@ Edit the Makefile and change SOURCE_DIR and ELLE constants.
 $ make -f <path_to_examples>/Makefile -j 4
 ```
 
-# What's next?
+## What's next?
 
 Now that you are ready to go, you can run examples, tweak them. If you have any trouble, contact us:
 
