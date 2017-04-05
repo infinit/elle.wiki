@@ -1,6 +1,6 @@
 This page shows how to build Elle.
 
-If you just want to give Elle a quick try, you should consider the Docker image [infinitd/elle](https://hub.docker.com/r/infinitd/elle) or our [tarball for Ubuntu LTS and later](https://storage.googleapis.com/elle_tarball/elle.tbz)
+_N.B.: If you just want to give Elle a quick try, you should consider the Docker image [infinitd/elle](https://hub.docker.com/r/infinitd/elle) or our [tarball for Ubuntu LTS and later](https://storage.googleapis.com/elle_tarball/elle.tbz)._
 
 ## Clone
 
