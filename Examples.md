@@ -15,7 +15,7 @@ The examples shipped with Elle are:
 - **demo/elle/reactor/echo_server:** Echo messages passed in TCP.
 - **demo/google_maps:** Query google maps API.
 
-You use use our [Docker image](#embrace-the-laziness-use-docker), [download our tarball](#use-the-tarball) for Ubuntu LTS and later or build Elle [manually](#use-git).
+You can use our [Docker image](#embrace-the-laziness-use-docker), [download our tarball](#use-the-tarball) for Ubuntu LTS and later or build Elle [manually](#use-git).
 
 Examples comes with build scripts for [Drake](https://github.com/infinit/drake), [CMake](https://cmake.org) and [make](https://www.gnu.org/software/make).
 
@@ -53,15 +53,15 @@ _N.B.: In this case, because the examples are stored on the host, you can use yo
 
 ### Use the tarball
 
-We provide a tarball of Elle, built for Ubuntu LTS and later. Extract Elle anywhere you like.
+We provide a tarball of Elle, built for Ubuntu LTS and later, available [here](https://storage.googleapis.com/elle_tarball/elle.tbz). Extract it anywhere you like.
 
 ```
-$> tar xvf elle.tar.gz -C <path>
+$> tar xvf elle.tbz -C <path>
 ```
 
 ### Use git
 
-For the section, consult [the build section]() of this wiki. In this case, you can use or the examples located on the git repository, or the tarball containing examples.
+For this section, consult [the build section](How-to-build) of this wiki. In this case, you can use or the examples located on the git repository, or the tarball containing examples.
 
 ## Build, run, tweak and re-run
 
